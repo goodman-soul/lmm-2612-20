@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>春野樱 - 角色详情</title>
+		<link rel="stylesheet" href="../../css/style.css" />
+	</head>
+	<body>
+		<header>
+			<div class="container">
+				<nav>
+					<div class="logo">NARUTO</div>
+					<ul>
+						<li><a href="../../index.html">首页</a></li>
+						<li><a href="../overview.html">作品概览</a></li>
+						<li><a href="../characters.html" class="active">角色图鉴</a></li>
+					</ul>
+				</nav>
+			</div>
+		</header>
+
+		<main class="container">
+			<a href="../characters.html" class="btn btn-secondary btn-back">&larr; 返回列表</a>
+
+			<h1 class="section-title">春野樱 (Haruno Sakura)</h1>
+
+			<div class="card detail-layout">
+				<img src="../../assets/images/sakura.png" alt="春野樱" class="detail-img" />
+
+				<div class="detail-content">
+					<h2>角色简介</h2>
+					<p>
+						新一代传说中的三忍之一，纲手的弟子。拥有精准的查克拉控制能力和怪力，擅长医疗忍术。在第四次忍界大战中，与鸣人和佐助并肩作战，展现了通过“百豪之术”获得额头菱形印记的强大实力。
+					</p>
+					<p>
+						虽然起初在第七班中稍显落后，但凭借不懈的努力，她成长为能够独当一面的优秀医疗忍者，并最终成为了木叶高层不可或缺的医疗支柱。
+					</p>
+
+					<h3>角色档案</h3>
+					<table>
+						<tr>
+							<th>生日</th>
+							<td>3月28日</td>
+						</tr>
+						<tr>
+							<th>血型</th>
+							<td>O型</td>
+						</tr>
+						<tr>
+							<th>查克拉属性</th>
+							<td>土、水、阴、阳</td>
+						</tr>
+						<tr>
+							<th>绝招</th>
+							<td>樱花冲、细患抽出之术、百豪之术</td>
+						</tr>
+					</table>
+
+					<h3>医疗忍术：掌仙术</h3>
+					<div class="heal-panel">
+						<p>当前队友生命值：<span id="hp-text">10%</span></p>
+						<div class="chakra-gauge heal-gauge">
+							<div
+								class="chakra-fill heal-fill"
+								id="heal-fill"
+							></div>
+						</div>
+						<button id="heal-btn" class="btn btn-heal">施放掌仙术</button>
+						<p id="heal-msg" class="heal-msg"></p>
+					</div>
+				</div>
+			</div>
+		</main>
+
+		<footer>
+			<div class="container">
+				<p>&copy; 2026 火影忍者粉丝站 | Made with Chakra</p>
+			</div>
+		</footer>
+
+		<script type="module" src="../../js/common.js"></script>
+		<script type="module" src="../../js/sakura.js"></script>
+	</body>
+</html>

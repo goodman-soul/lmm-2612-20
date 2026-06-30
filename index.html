@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>火影忍者 - 首页</title>
+		<link rel="stylesheet" href="css/style.css" />
+	</head>
+	<body>
+		<header>
+			<div class="container">
+				<nav>
+					<div class="logo">NARUTO</div>
+					<ul>
+						<li><a href="#" class="active">首页</a></li>
+						<li><a href="pages/overview.html">作品概览</a></li>
+						<li><a href="pages/characters.html">角色图鉴</a></li>
+					</ul>
+				</nav>
+			</div>
+		</header>
+
+		<main class="container">
+			<!-- 海报区域 -->
+			<section class="hero">
+				<h1 class="section-title">欢迎来到忍者世界</h1>
+				<img src="assets/images/poster.png" alt="火影忍者海报" width="800" height="400" />
+				<p>《火影忍者》是日本漫画家岸本齐史的代表作，作品于1999年开始在《周刊少年JUMP》上连载。</p>
+				<p>
+					故事成功地将原本隐藏在黑暗中，用世界上最强大的毅力和最艰辛的努力去做最密不可宣和隐讳残酷的事情的忍者，描绘成了太阳下最值得骄傲最光明无限的职业。
+				</p>
+			</section>
+
+			<!-- 轮播卡片 -->
+			<section class="quotes-carousel">
+				<h2 class="section-title">经典语录</h2>
+				<div class="carousel-container">
+					<div class="card carousel-card">
+						<h3 id="carousel-title">...</h3>
+						<p id="carousel-content">...</p>
+					</div>
+					<div class="carousel-controls">
+						<button id="prev-btn" class="btn">上一条</button>
+						<button id="next-btn" class="btn">下一条</button>
+					</div>
+				</div>
+			</section>
+
+			<!-- 关于作者 -->
+			<section class="about-author">
+				<img src="assets/images/me.png" alt="作者头像" class="author-img" />
+				<div class="author-info">
+					<h2 class="section-title">关于作者</h2>
+					<p>
+						你好，我是这个网站的制作者。我也是一名火影迷，最喜欢的角色是宇智波鼬。希望这个小站能让你回忆起那份热血。
+					</p>
+					<p>本站完全使用 HTML/CSS/JS 原生开发，旨在展示前端基础构建能力。</p>
+				</div>
+			</section>
+		</main>
+
+		<footer>
+			<div class="container">
+				<p>&copy; 2026 火影忍者粉丝站 | Made with Chakra</p>
+			</div>
+		</footer>
+
+		<script type="module" src="js/common.js"></script>
+		<script type="module" src="js/index.js"></script>
+	</body>
+</html>

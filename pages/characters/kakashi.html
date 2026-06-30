@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>旗木卡卡西 - 角色详情</title>
+		<link rel="stylesheet" href="../../css/style.css" />
+	</head>
+	<body>
+		<header>
+			<div class="container">
+				<nav>
+					<div class="logo">NARUTO</div>
+					<ul>
+						<li><a href="../../index.html">首页</a></li>
+						<li><a href="../overview.html">作品概览</a></li>
+						<li><a href="../characters.html" class="active">角色图鉴</a></li>
+					</ul>
+				</nav>
+			</div>
+		</header>
+
+		<main class="container">
+			<a href="../characters.html" class="btn btn-secondary btn-back">&larr; 返回列表</a>
+
+			<h1 class="section-title">旗木卡卡西 (Hatake Kakashi)</h1>
+
+			<div class="card detail-layout">
+				<img src="../../assets/images/kakashi.png" alt="旗木卡卡西" class="detail-img" id="kakashi-img" />
+
+				<div class="detail-content">
+					<h2>角色简介</h2>
+					<p>
+						木叶第六代火影，鸣人、佐助和小樱的导师。人称“拷贝忍者卡卡西”，左眼曾拥有带土赠予的写轮眼，据说复制了上千种忍术。
+					</p>
+					<p>平日里总是慵懒地看着《亲热天堂》，但在关键时刻是极其可靠的队长。在忍界大战中起到了至关重要的指挥作用。</p>
+
+					<h3>角色档案</h3>
+					<table>
+						<tr>
+							<th>生日</th>
+							<td>9月15日</td>
+						</tr>
+						<tr>
+							<th>血型</th>
+							<td>O型</td>
+						</tr>
+						<tr>
+							<th>查克拉属性</th>
+							<td>雷、水、火、土、风、阴、阳</td>
+						</tr>
+						<tr>
+							<th>绝招</th>
+							<td>雷切、神威、多重影分身</td>
+						</tr>
+					</table>
+
+					<div class="jutsu-section">
+						<h3>忍术演示：替身术</h3>
+						<p>在受到攻击的瞬间，用木桩替换自己的位置。</p>
+						<button id="jutsu-btn" class="btn btn-jutsu">使用替身术</button>
+						<p id="jutsu-msg" class="jutsu-msg"></p>
+					</div>
+				</div>
+			</div>
+		</main>
+
+		<footer>
+			<div class="container">
+				<p>&copy; 2026 火影忍者粉丝站 | Made with Chakra</p>
+			</div>
+		</footer>
+
+		<script type="module" src="../../js/common.js"></script>
+		<script type="module" src="../../js/kakashi.js"></script>
+	</body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>漩涡鸣人 - 角色详情</title>
+		<link rel="stylesheet" href="../../css/style.css" />
+	</head>
+	<body>
+		<header>
+			<div class="container">
+				<nav>
+					<div class="logo">NARUTO</div>
+					<ul>
+						<li><a href="../../index.html">首页</a></li>
+						<li><a href="../overview.html">作品概览</a></li>
+						<li><a href="../characters.html" class="active">角色图鉴</a></li>
+					</ul>
+				</nav>
+			</div>
+		</header>
+
+		<main class="container">
+			<a href="../characters.html" class="btn btn-secondary btn-back">&larr; 返回列表</a>
+
+			<h1 class="section-title">漩涡鸣人 (Uzumaki Naruto)</h1>
+
+			<div class="card detail-layout">
+				<img src="../../assets/images/naruto.png" alt="漩涡鸣人" class="detail-img" />
+
+				<div class="detail-content">
+					<h2>角色简介</h2>
+					<p>
+						火之国木叶隐村的忍者，四代目火影波风水门和漩涡玖辛奈之子，六道仙人次子阿修罗的转世。刚出生时父母为保护村子而牺牲，并将强大的尾兽“九尾”封印于鸣人体内。
+					</p>
+					<p>
+						成为孤儿的鸣人受尽了村人的冷落，但他并未因此放弃，而是下定决心要成为火影，让所有人都认可他的存在。在不断的修炼与战斗中，他逐渐成长为能够独当一面的忍者，并最终实现了梦想，成为了七代目火影。
+					</p>
+
+					<h3>角色档案</h3>
+					<table>
+						<tr>
+							<th>生日</th>
+							<td>10月10日</td>
+						</tr>
+						<tr>
+							<th>血型</th>
+							<td>B型</td>
+						</tr>
+						<tr>
+							<th>查克拉属性</th>
+							<td>风、雷、土、水、火、阳</td>
+						</tr>
+						<tr>
+							<th>绝招</th>
+							<td>螺旋丸、影分身之术、仙人模式</td>
+						</tr>
+					</table>
+
+					<h3>查克拉状态</h3>
+					<div class="chakra-gauge">
+						<div class="chakra-fill" id="chakra-fill"></div>
+						<span class="chakra-text" id="chakra-text">0%</span>
+					</div>
+					<button id="charge-btn" class="btn">查克拉充能</button>
+				</div>
+			</div>
+		</main>
+
+		<footer>
+			<div class="container">
+				<p>&copy; 2026 火影忍者粉丝站 | Made with Chakra</p>
+			</div>
+		</footer>
+
+		<script type="module" src="../../js/common.js"></script>
+		<script type="module" src="../../js/naruto.js"></script>
+	</body>
+</html>

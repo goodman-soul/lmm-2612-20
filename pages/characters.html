@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>火影忍者 - 角色图鉴</title>
+		<link rel="stylesheet" href="../css/style.css" />
+	</head>
+	<body>
+		<header>
+			<div class="container">
+				<nav>
+					<div class="logo">NARUTO</div>
+					<ul>
+						<li><a href="../index.html">首页</a></li>
+						<li><a href="overview.html">作品概览</a></li>
+						<li><a href="#" class="active">角色图鉴</a></li>
+					</ul>
+				</nav>
+			</div>
+		</header>
+
+		<main class="container">
+			<h1 class="section-title">忍者名录</h1>
+
+			<!-- 搜索区域 -->
+			<div class="search-bar">
+				<input type="text" id="search-input" placeholder="输入角色名搜索..." />
+				<button id="clear-btn" class="btn btn-secondary">清空</button>
+			</div>
+
+			<p id="no-result" class="no-result">未找到相关角色</p>
+
+			<!-- 角色网格 -->
+			<div class="character-grid">
+				<!-- 鸣人 -->
+				<div class="card char-card" data-name="鸣人 naruto">
+					<img src="../assets/images/naruto.png" alt="漩涡鸣人" />
+					<div class="char-info">
+						<h3>漩涡鸣人</h3>
+						<p>意外性第一的忍者，现任七代火影。</p>
+						<a href="characters/naruto.html" class="btn btn-detail">查看详情</a>
+					</div>
+				</div>
+
+				<!-- 佐助 -->
+				<div class="card char-card" data-name="佐助 sasuke">
+					<img src="../assets/images/sasuke.png" alt="宇智波佐助" />
+					<div class="char-info">
+						<h3>宇智波佐助</h3>
+						<p>为了复仇而活的宇智波末裔，拥有写轮眼。</p>
+						<a href="characters/sasuke.html" class="btn btn-detail">查看详情</a>
+					</div>
+				</div>
+
+				<!-- 小樱 -->
+				<div class="card char-card" data-name="小樱 sakura">
+					<img src="../assets/images/sakura.png" alt="春野樱" />
+					<div class="char-info">
+						<h3>春野樱</h3>
+						<p>师从纲手的新三忍一点红，医疗忍者。</p>
+						<a href="characters/sakura.html" class="btn btn-detail">查看详情</a>
+					</div>
+				</div>
+
+				<!-- 卡卡西 -->
+				<div class="card char-card" data-name="卡卡西 kakashi">
+					<img src="../assets/images/kakashi.png" alt="旗木卡卡西" />
+					<div class="char-info">
+						<h3>旗木卡卡西</h3>
+						<p>第七班导师，被称为“复制忍者”的天才。</p>
+						<a href="characters/kakashi.html" class="btn btn-detail">查看详情</a>
+					</div>
+				</div>
+			</div>
+		</main>
+
+		<footer>
+			<div class="container">
+				<p>&copy; 2026 火影忍者粉丝站 | Made with Chakra</p>
+			</div>
+		</footer>
+
+		<script type="module" src="../js/common.js"></script>
+		<script type="module" src="../js/characters.js"></script>
+	</body>
+</html>

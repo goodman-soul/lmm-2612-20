@@ -1,0 +1,478 @@
+/* Global CSS Variables */
+:root {
+	--primary-color: #f7941e; /* Naruto Orange */
+	--secondary-color: #1a1a1a; /* Ninja Black */
+	--accent-color: #e60000; /* Sharingan Red */
+	--text-color: #333;
+	--bg-color: #f4f4f4;
+	--white: #fff;
+	--border-radius: 8px;
+	--transition: all 0.3s ease;
+}
+
+/* Reset & Base Styles */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	line-height: 1.6;
+	color: var(--text-color);
+	background-color: var(--bg-color);
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+}
+
+a {
+	text-decoration: none;
+	color: inherit;
+}
+
+ul {
+	list-style: none;
+}
+
+img {
+	max-width: 100%;
+	display: block;
+	object-fit: cover;
+}
+
+/* Layout */
+header {
+	background-color: var(--secondary-color);
+	color: var(--white);
+	padding: 1rem 0;
+	position: sticky;
+	top: 0;
+	z-index: 100;
+	box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.container {
+	width: 90%;
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0 15px;
+}
+
+nav {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+nav .logo {
+	font-size: 1.5rem;
+	font-weight: bold;
+	color: var(--primary-color);
+}
+
+nav ul {
+	display: flex;
+	gap: 20px;
+}
+
+nav a {
+	transition: var(--transition);
+}
+
+nav a:hover,
+nav a.active {
+	color: var(--primary-color);
+}
+
+main {
+	flex: 1;
+	padding: 2rem 0;
+}
+
+footer {
+	background-color: var(--secondary-color);
+	color: var(--white);
+	text-align: center;
+	padding: 1.5rem 0;
+	margin-top: auto;
+}
+
+/* Components */
+.section-title {
+	text-align: center;
+	margin-bottom: 2rem;
+	font-size: 2rem;
+	color: var(--secondary-color);
+	border-bottom: 3px solid var(--primary-color);
+	display: inline-block;
+	padding-bottom: 5px;
+}
+
+.card {
+	background: var(--white);
+	border-radius: var(--border-radius);
+	padding: 1.5rem;
+	box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+	transition: var(--transition);
+}
+
+.card:hover {
+	transform: translateY(-5px);
+	box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+
+.btn {
+	display: inline-block;
+	background: var(--primary-color);
+	color: var(--white);
+	padding: 0.8rem 1.5rem;
+	border: none;
+	border-radius: var(--border-radius);
+	cursor: pointer;
+	font-size: 1rem;
+	transition: var(--transition);
+}
+
+.btn:hover {
+	background: #d87d0e;
+}
+
+.btn-secondary {
+	background: var(--secondary-color);
+}
+
+.btn-secondary:hover {
+	background: #333;
+}
+
+/* Page Specific: Index */
+.hero {
+	text-align: center;
+	margin-bottom: 3rem;
+}
+
+.hero img {
+	width: 100%;
+	max-height: 400px;
+	object-position: center;
+	border-radius: var(--border-radius);
+	margin-bottom: 1.5rem;
+}
+
+.carousel-container {
+	max-width: 600px;
+	margin: 2rem auto;
+	text-align: center;
+	position: relative;
+}
+
+.carousel-card {
+	background: var(--white);
+	padding: 2rem;
+	border-left: 5px solid var(--primary-color);
+	min-height: 150px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+.carousel-controls {
+	margin-top: 1rem;
+	display: flex;
+	justify-content: center;
+	gap: 1rem;
+}
+
+.about-author {
+	display: flex;
+	flex-direction: column; /* Mobile by default */
+	align-items: center;
+	gap: 2rem;
+	margin-top: 3rem;
+	margin-bottom: 2rem;
+}
+
+.author-img {
+	width: 150px;
+	height: 150px;
+	border-radius: 50%;
+	border: 4px solid var(--primary-color);
+	object-position: 0 center;
+}
+
+/* Page Specific: Overview */
+.accordion-item {
+	background: var(--white);
+	margin-bottom: 0.5rem;
+	border-radius: var(--border-radius);
+	overflow: hidden;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.accordion-header {
+	padding: 1rem 1.5rem;
+	cursor: pointer;
+	background: #eee;
+	font-weight: bold;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.accordion-header:hover {
+	background: #e0e0e0;
+}
+
+.accordion-content {
+	max-height: 0;
+	overflow: hidden;
+	transition: max-height 0.3s ease-out;
+	padding: 0 1.5rem;
+}
+
+.accordion-content.active {
+	max-height: 500px; /* Arbitrary large height */
+	padding: 1rem 1.5rem;
+}
+
+/* Page Specific: Characters */
+.search-bar {
+	margin-bottom: 2rem;
+	display: flex;
+	gap: 10px;
+	justify-content: center;
+}
+
+.search-bar input {
+	padding: 0.8rem;
+	width: 100%;
+	max-width: 300px;
+	border: 1px solid #ddd;
+	border-radius: var(--border-radius);
+}
+
+.character-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+	gap: 2rem;
+}
+
+.char-card img {
+	width: 100%;
+	height: 200px;
+	border-radius: var(--border-radius) var(--border-radius) 0 0;
+}
+
+.char-info {
+	padding: 1rem;
+	text-align: center;
+}
+
+/* Page Specific: Details (Naruto/Sasuke) */
+.detail-layout {
+	display: flex;
+	flex-direction: column;
+	gap: 2rem;
+}
+
+.detail-img {
+	width: 100%;
+	max-height: 400px;
+	border-radius: var(--border-radius);
+}
+
+.chakra-gauge {
+	width: 100%;
+	height: 30px;
+	background: #ddd;
+	border-radius: 15px;
+	overflow: hidden;
+	margin: 1rem 0;
+	position: relative;
+}
+
+.chakra-fill {
+	height: 100%;
+	width: 0%;
+	background: linear-gradient(90deg, #ff9a00, #ff4e00);
+	transition: width 1s ease-out;
+}
+
+.chakra-text {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	font-weight: bold;
+	color: #333;
+	z-index: 2;
+}
+
+/* Sharingan Mode */
+body.sharingan-mode {
+	background-color: #2a0000;
+	color: #ffcccc;
+}
+
+body.sharingan-mode .card,
+body.sharingan-mode header,
+body.sharingan-mode footer {
+	background-color: #4a0000;
+	color: #fff;
+	border: 1px solid #ff0000;
+}
+
+body.sharingan-mode .section-title {
+	border-bottom-color: #fff;
+}
+
+body.sharingan-mode table th {
+	background-color: #600000;
+	color: #fff;
+	border-color: #ff0000;
+}
+
+body.sharingan-mode table td {
+	border-color: #ff0000;
+}
+
+/* Tables */
+table {
+	width: 100%;
+	border-collapse: collapse;
+	margin: 1rem 0;
+}
+
+th,
+td {
+	padding: 0.8rem;
+	border: 1px solid #ddd;
+	text-align: left;
+}
+
+th {
+	background-color: #f0f0f0;
+}
+
+/* Responsive Media Queries */
+@media (min-width: 768px) {
+	.about-author {
+		flex-direction: row;
+		justify-content: center;
+	}
+
+	.detail-layout {
+		flex-direction: row;
+	}
+
+	.detail-img {
+		max-width: 40%;
+	}
+
+	.detail-content {
+		flex: 1;
+	}
+}
+
+@media (max-width: 480px) {
+	.section-title {
+		font-size: 1.5rem;
+	}
+
+	.nav-links {
+		font-size: 0.9rem;
+	}
+}
+
+/* Utility: back button spacing */
+.btn-back {
+	margin-bottom: 20px;
+}
+
+/* Utility: detail link in character card */
+.btn-detail {
+	margin-top: 10px;
+}
+
+/* Characters: no result message */
+.no-result {
+	display: none;
+	text-align: center;
+	color: red;
+}
+
+/* Overview: arcs section */
+.arcs {
+	margin-top: 2rem;
+}
+
+/* Sasuke: ability section */
+.ability-section {
+	margin-top: 2rem;
+}
+
+/* Sasuke: status text */
+.status-text {
+	font-weight: bold;
+	margin: 10px 0;
+}
+
+/* Kakashi: jutsu section */
+.jutsu-section {
+	margin-top: 2rem;
+	border-top: 2px dashed #ccc;
+	padding-top: 1rem;
+}
+
+/* Kakashi: jutsu button */
+.btn-jutsu {
+	background-color: #2e8b57;
+}
+
+.btn-jutsu:hover {
+	background-color: #246b45;
+}
+
+/* Kakashi: jutsu message */
+.jutsu-msg {
+	margin-top: 10px;
+	font-style: italic;
+}
+
+/* Sakura: heal panel */
+.heal-panel {
+	background: #eee;
+	padding: 1rem;
+	border-radius: 8px;
+	border: 1px solid #ddd;
+}
+
+/* Sakura: heal gauge override */
+.chakra-gauge.heal-gauge {
+	background: #ccffcc;
+}
+
+/* Sakura: heal fill override */
+.chakra-fill.heal-fill {
+	background: linear-gradient(90deg, #00ff00, #00aa00);
+	width: 10%;
+}
+
+/* Sakura: heal button */
+.btn-heal {
+	background-color: #ff69b4;
+}
+
+.btn-heal:hover {
+	background-color: #e0559e;
+}
+
+/* Sakura: heal message */
+.heal-msg {
+	margin-top: 10px;
+	color: #00aa00;
+	min-height: 1.5em;
+}
